@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Your Personal Bio - HTML & Tailwind</title>
+    <!-- Load Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* Custom styles to enhance visual appeal */
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f4f7fa; /* Light background */
+            min-height: 100vh;
+        }
+        /* Style for interactive social buttons */
+        .social-link {
+            transition: all 0.2s;
+        }
+        .social-link:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -2px rgba(0, 0, 0, 0.06);
+        }
+    </style>
+</head>
+<body class="p-4 sm:p-8 flex flex-col items-center">
+
+    <!-- Main Profile Card Container -->
+    <main class="max-w-4xl w-full bg-white shadow-xl rounded-2xl overflow-hidden mb-8">
+        
+        <!-- Header Section -->
+        <header class="bg-gray-800 text-white p-6 sm:p-10 flex flex-col sm:flex-row items-center justify-between">
+            
+            <!-- Profile Picture Placeholder -->
+            <div class="flex-shrink-0 mb-4 sm:mb-0 sm:mr-6">
+                <img 
+                    src="https://placehold.co/120x120/a855f7/ffffff?text=YBD" 
+                    alt="Placeholder image of your initials."
+                    class="rounded-full border-4 border-purple-300 shadow-lg transition-transform hover:scale-105"
+                >
+            </div>
+            
+            <!-- Name and Title -->
+            <div class="text-center sm:text-left flex-grow">
+                <h1 class="text-3xl sm:text-4xl font-extrabold tracking-tight">
+                    Mr. Yogesh B. Desale
+                </h1>
+                <p class="text-purple-300 text-lg font-medium mt-1">
+                    Frontend Developer | Aspiring Web Creator
+                </p>
+                <!-- NEW: Company Name / Current Affiliation -->
+                <p class="text-sm text-gray-400 mt-1">
+                    Currently working at <span class="font-bold text-purple-200">YBD Web Development Ltd.</span>
+                </p>
+            </div>
+        </header>
+
+        <!-- Navigation Section -->
+        <nav class="bg-gray-100 border-b border-gray-200">
+            <ul class="flex justify-around text-center py-3 text-sm sm:text-base font-semibold">
+                <li><a href="#about" class="text-gray-700 hover:text-purple-600 px-3 py-1 block transition duration-150">About Me</a></li>
+                <li><a href="#skills" class="text-gray-700 hover:text-purple-600 px-3 py-1 block transition duration-150">Skills</a></li>
+                <li><a href="#gallery" class="text-gray-700 hover:text-purple-600 px-3 py-1 block transition duration-150">Gallery</a></li>
+                <li><a href="contact.html" class="text-purple-600 hover:text-gray-700 px-3 py-1 block transition duration-150 font-bold border-l border-gray-300">Contact Form</a></li>
+            </ul>
+        </nav>
+
+        <!-- Main Content (Sections) -->
+        <div class="p-6 sm:p-10 space-y-10">
+
+            <!-- About Me Section -->
+            <section id="about" class="bg-purple-50 p-6 rounded-xl shadow-inner">
+                <h2 class="text-2xl font-bold text-gray-800 mb-4 border-b pb-2 border-purple-300">👋 About Me</h2>
+                <p class="text-gray-700 leading-relaxed">
+                    I'm a passionate self-learner currently diving deep into the world of **HTML5 and CSS**. My goal is to master front-end fundamentals to build beautiful, responsive, and accessible user interfaces. I believe the web should be intuitive and engaging for everyone. I am always looking for new challenges and ways to apply my growing skills.
+                </p>
+            </section>
+
+            <!-- Skills Section -->
+            <section id="skills">
+                <h2 class="text-2xl font-bold text-gray-800 mb-4 border-b pb-2 border-gray-300">🛠️ Key Skills</h2>
+                <div class="grid grid-cols-2 md:grid-cols-4 gap-4 text-center">
+                    
+                    <div class="p-4 bg-blue-100 rounded-lg font-medium text-blue-800 shadow-md">HTML5 (Structure)</div>
+                    <div class="p-4 bg-green-100 rounded-lg font-medium text-green-800 shadow-md">CSS (Styling)</div>
+                    <div class="p-4 bg-yellow-100 rounded-lg font-medium text-yellow-800 shadow-md">Tailwind CSS (Utility)</div>
+                    <div class="p-4 bg-red-100 rounded-lg font-medium text-red-800 shadow-md">Responsive Design</div>
+                    
+                </div>
+            </section>
+            
+            <!-- Image Gallery Section -->
+            <section id="gallery" class="bg-gray-100 p-6 rounded-xl shadow-inner">
+                <h2 class="text-2xl font-bold text-gray-800 mb-4 border-b pb-2 border-gray-400">🖼️ Image Gallery</h2>
+                <p class="text-gray-700 mb-4">Display of images </p>
+                
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                    
+                    <div class="overflow-hidden rounded-lg shadow-md hover:shadow-xl transition duration-300">
+                        <img 
+                            src="design_image.jpg"
+                            alt="A conceptual image of a futuristic web design."
+                            class="w-full h-auto object-cover"
+                        >
+                        <p class="text-center text-sm text-gray-600 p-2 bg-white">Design Concept (Internal Image)</p>
+                    </div>
+
+                    <div class="overflow-hidden rounded-lg shadow-md hover:shadow-xl transition duration-300">
+                        <img 
+                            src="html_css.jpg"
+                            alt="Visual representation of HTML5 and CSS3 logos."
+                            class="w-full h-auto object-cover"
+                        >
+                        <p class="text-center text-sm text-gray-600 p-2 bg-white">HTML5 & CSS3 (External Resource)</p>
+                    </div>
+
+                </div>
+                
+                <p class="text-center text-sm text-gray-500 mt-4">
+                   
+                </p>
+            </section>
+            
+            <!-- Social/Contact Links Section (NEW) -->
+            <section id="social">
+                <h2 class="text-2xl font-bold text-gray-800 mb-4 border-b pb-2 border-purple-500">📞 Connect With Me</h2>
+                <p class="text-gray-700 mb-6">
+                    Find my professional details and portfolio links below.
+                </p>
+                
+                <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+                    
+                    <!-- Email Link -->
+                    <a href="mailto:yogeshdesaleb@gmail.com" class="social-link p-4 bg-red-500 text-white font-semibold rounded-xl text-center shadow-lg hover:bg-red-600">
+                        <span class="text-xl">📧</span> Email Me
+                    </a>
+                    
+                    <!-- LinkedIn Link -->
+                    <a href="https://www.linkedin.com/in/yogesh-desale-3008a190" target="_blank" class="social-link p-4 bg-blue-700 text-white font-semibold rounded-xl text-center shadow-lg hover:bg-blue-800">
+                        <span class="text-xl">💼</span> LinkedIn
+                    </a>
+
+                    <!-- Company/Website Link (Using company name placeholder) -->
+                    <a href="https://yourcompany.com" target="_blank" class="social-link p-4 bg-gray-600 text-white font-semibold rounded-xl text-center shadow-lg hover:bg-gray-700">
+                        <span class="text-xl">🌐</span> Company Website
+                    </a>
+                </div>
+            </section>
+
+
+        </div>
+    </main>
+
+    <!-- Footer Section (Visually Enhanced) -->
+    <footer class="text-center text-gray-800 text-sm mt-4 p-4 w-full max-w-4xl bg-gray-200 rounded-lg shadow-md font-medium border-t border-gray-300">
+        <p>Built with pure HTML5 and Tailwind CSS. Structure is key!</p>
+    </footer>
+
+</body>
+</html>
